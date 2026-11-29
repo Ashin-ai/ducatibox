@@ -1,0 +1,48 @@
+{% extends "exporter/common.html" %}
+{% block content %}
+<br><br>
+<!-- Bootstrap 5 Styles -->
+<div class="container mt-5">
+    <h2 class="mb-4 text-center">Order Details</h2>
+
+    <div class="row">
+        {% for order in ord %}
+        <div class="col-md-4 mb-4">
+            <div class="card shadow-sm">
+                <div class="card-body">
+                    <h5 class="card-title">Order ID: {{ order.id }}</h5>
+                    <p><strong>Name:</strong> {{ order.name }}</p>
+                    <p><strong>Phone:</strong> {{ order.phone }}</p>
+                    <p><strong>Address:</strong> {{ order.address }}, {{ order.city }}, {{ order.state }}, {{ order.postal_code }}, {{ order.country }}</p>
+                    <hr>
+                    <p><strong>Product:</strong> {{ order.product.name }}</p>
+                    <p><strong>Price:</strong> ${{ order.product.price }}</p>
+                    <p><strong>Status:</strong> <span class="badge {% if order.status == 'Pending' %} bg-warning 
+                        {% elif order.status == 'Shipped' %} bg-primary 
+                        {% elif order.status == 'Delivered' %} bg-success 
+                        {% endif %}">{{ order.status }}</span></p>
+
+                    <p><strong>Payment:</strong> 
+                        <span class="badge {% if order.payment_status == 'Paid' %} bg-success 
+                        {% else %} bg-danger {% endif %}">{{ order.payment_status }}</span>
+                    </p>
+
+                    <div class="d-flex justify-content-between">
+                        <a href="/deletebb?id={{ order.id }}" class="btn-danger btn-sm">Delete</a>
+                        
+                        {% if order.status == 'Pending' %}
+                            <a href="/shipped?id={{ order.id }}" class="btn-warning btn-sm">Mark as Shipped</a>
+                        {% elif order.status == 'Shipped' %}
+                            <a href="/delivered?id={{ order.id }}" class="btn-primary btn-sm">Mark as Delivered</a>
+                        {% elif order.status == 'Delivered' %}
+                            <span class="badge bg-success p-2">Delivered</span>
+                        {% endif %}
+                    </div>
+                </div>
+            </div>
+        </div>
+        {% endfor %}
+    </div>
+</div>
+<br><br><br>
+{% endblock %}

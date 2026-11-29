@@ -1,0 +1,99 @@
+{% extends "user/user_common.html" %}
+
+{% block content %}
+{% load static %}
+<br><br>
+<!-- Bootstrap Icons (FontAwesome) -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+<style>
+    .card-custom {
+        border-radius: 12px;
+        box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+        transition: transform 0.3s ease-in-out;
+    }
+    .card-custom:hover {
+        transform: scale(1.02);
+    }
+    .btn-delete {
+        background-color: #dc3545;
+        color: white;
+        border-radius: 5px;
+        padding: 8px 12px;
+    }
+    .btn-delete:hover {
+        background-color: #c82333;
+    }
+    .btn-bill {
+        background-color: #28a745;
+        color: white;
+        border-radius: 5px;
+        padding: 8px 12px;
+    }
+    .btn-bill:hover {
+        background-color: #218838;
+    }
+</style>
+
+<div class="container mt-5">
+    <h2 class="text-center mb-4"><i class="fas fa-tools"></i> Service Requests</h2>
+    <br><br>
+    <div class="row">
+        {% for request in req %}
+        <div class="col-md-4 mb-4">
+            <div class="card card-custom">
+                <div class="card-body">
+                    <h5 class="card-title"><i class="fas fa-user"></i> {{ request.name }}</h5>
+                    <p class="card-text"><i class="fas fa-phone"></i> {{ request.phone }}</p>
+                    <p class="card-text"><i class="fas fa-car"></i> {{ request.car_model }}</p>
+                    <p class="card-text"><i class="far fa-calendar-alt"></i> {{ request.service_date }}</p>
+                    <p class="card-text">Address: {{ request.address }}</p>
+                    
+                    <p class="card-text">
+                        <strong>Status: </strong>
+                        {% if request.status == "Completed" %}
+                            <span class="badge bg-success"><i class="fas fa-check-circle"></i> Completed</span>
+                        {% else %}
+                            <span class="badge bg-warning"><i class="fas fa-spinner"></i> {{ request.status }}</span>
+                        {% endif %}
+                    </p>
+                    <!-- <p class="card-text">
+                        <strong>Status: </strong>
+                        {% if request.status == "paid" %}
+                            <span class="badge bg"><i class="fas fa-check-circle"></i> paid</span>
+                        {% else %}
+                            <span class="badge bg"><i class="fas fa-spinner"></i> {{ request.payment_status }}</span>
+                        {% endif %}
+                    </p> -->
+
+                    <div class="d-flex justify-content-between">
+                        <a href="/delete_data/?id={{ request.id }}" class="btn-delete">
+                            <i class="fas fa-trash"></i> Delete
+                        </a>
+
+                        {% if request.status == "Completed" %}
+                        <a href="/billview/" class="btn-bill">
+                            <i class="fas fa-file-invoice-dollar"></i> View Bill
+                        </a>
+                        <!-- <a href="/pay?id={{request.id}}" class="btn-bill">
+                            <i class="fas fa-file-invoice-dollar"></i> pay
+                        </a> -->
+                        {% elif request.status == "Delivered" %}
+
+                        <a href="/userfeedback/" class="btn-bill">
+                            <i class="fas fa-file-invoice-dollar"></i>Add Feedback
+                        </a>
+                        {% endif %}
+                    </div>
+                </div>
+            </div>
+        </div>
+        {% empty %}
+        <div class="col-12 text-center">
+            <p class="alert alert-info">No service requests available.</p>
+        </div>
+        {% endfor %}
+    </div>
+</div>
+<br><br><br>
+{% endblock %}

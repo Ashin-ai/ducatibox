@@ -1,0 +1,19 @@
+﻿# Virtual environment
+wash/
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Local database (contains your local users/data)
+db.sqlite3
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.env

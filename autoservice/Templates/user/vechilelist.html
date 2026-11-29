@@ -1,0 +1,48 @@
+{% extends "user/user_common.html" %}
+
+{% block content %}
+<br><br>
+<div class="container mt-5">
+    <h2 class="mb-4 text-center">Vehicle Buy List</h2>
+
+    {% if lis %}
+    <div class="row">
+        {% for vehicle in lis %}
+        <div class="col-md-4">
+            <div class="card mb-4 shadow-sm">
+                {% if vehicle.image %}
+                <img src="{{ vehicle.image.url }}" class="card-img-top" alt="{{ vehicle.vehiclename }}" style="height: 200px; object-fit: cover;">
+                {% else %}
+                <div class="text-center p-4 bg-light">No Image</div>
+                {% endif %}
+                
+                <div class="card-body">
+                    <h5 class="card-title">{{ vehicle.vehiclename }}</h5>
+                    <p class="card-text"><strong>Make Year:</strong> {{ vehicle.make_year }}</p>
+                    <p class="card-text"><strong>Price:</strong> ₹{{ vehicle.price }}</p>
+                    <p class="card-text"><strong>Agreed Price:</strong> ₹{{ vehicle.agreed_price }}</p>
+                    <p class="card-text"><strong>Status:</strong> <span class="badge bg-info">{{ vehicle.status }}</span></p>
+                    <p class="card-text text-muted">{{ vehicle.description|truncatewords:20 }}</p>
+
+                    <div class="d-grid gap-2">
+                        {% if vehicle.status == "Pending" %}
+                            <a href="/approve_vechile?id={{ vehicle.id }}" class="btn btn-success">✅ Accept Deal</a>
+                        {% elif vehicle.status == "Approved" %}
+                            <a href="/vehicle_rejectq?id={{ vehicle.id }}" class="btn btn-danger">❌ Reject Deal</a>
+                       
+                        {% endif %}
+                    </div>
+                    
+                </div>
+            </div>
+        </div>
+        {% endfor %}
+    </div>
+    {% else %}
+    <div class="alert alert-info text-center" role="alert">
+        No vehicles available at the moment.
+    </div>
+    {% endif %}
+</div>
+<br><br>
+{% endblock %}

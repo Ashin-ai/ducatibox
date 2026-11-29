@@ -1,0 +1,976 @@
+<!DOCTYPE html>
+<html lang="zxx">
+    
+<!-- Mirrored from wpthemebooster.com/demo/themeforest/html/ducatibox/index.html by HTTrack Website Copier/3.x [XR&CO'2014], Thu, 12 Dec 2024 12:18:04 GMT -->
+<head>
+        <!-- Meta Tags -->
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0">
+        <meta name="description" content="Ducatibox - Car Service & Auto Repair Template">
+        <meta name="author" content="">
+
+        <!-- Favicon and touch Icons -->
+        <link href="/static/assets/img/favicon.png" rel="shortcut icon" type="image/png">
+        <link href="/static/assets/img/apple-touch-icon.html" rel="apple-touch-icon">
+        <link href="/static/assets/img/apple-touch-icon-72x72.html" rel="apple-touch-icon" sizes="72x72">
+        <link href="/static/assets/img/apple-touch-icon-114x114.html" rel="apple-touch-icon" sizes="114x114">
+        <link href="/static/assets/img/apple-touch-icon-144x144.html" rel="apple-touch-icon" sizes="144x144">
+
+        <!-- Page Title -->
+        <title>Ducatibox - Car Service & Auto Repair Template</title>    
+        
+        <!-- Styles Include -->
+        <link rel="stylesheet" href="/static/assets/css/main.css">
+        
+    </head>
+    {% for m in messages %}
+    <script>
+        alert("{{m}}")
+    </script>
+    {% endfor %}
+
+    <body>
+
+        <!-- Preloader -->
+        <div id="preloader">
+			<div class="preloader-inner">
+				<div class="spinner">
+                    <img src="/static/assets/img/preloader-logo.svg" alt="img">
+                    <img src="/static/assets/img/preloader-wheel.svg" alt="img" class="wheel">
+                </div>
+				<div class="loading-text">
+					<img src="/static/assets/img/preloader-logo-text.svg" alt="img">
+				</div>
+			</div>
+		</div>
+        
+        <!-- Color Mode Switcher -->
+		<div id="mode_switcher">
+			<span><i class="bi bi-moon-fill"></i></span>	
+		</div> 
+        
+        <!-- Main Header -->
+        <header class="header">
+  
+
+            <!-- Lower Bar -->
+            <div class="header-inner">
+                <div class="container-fluid pe-0">
+                    <div class="d-flex align-items-center justify-content-between">
+                        <!-- Left Part -->
+                        <div class="header_left_part d-flex align-items-center">
+                            <div class="logo">
+                                <a href="" class="light_logo"><img src="/static/assets/img/logo.svg" alt="logo"></a>
+                            </div>
+                        </div>
+
+                        <!-- Right Part -->
+                        <!-- <div class="header_right_part d-flex align-items-center" style="margin-left: 50px;"> -->
+                            <div class="mainnav d-none d-xl-block">
+                                <ul class="main-menu">
+                                    <li><a href="/userhome/">Home</a></li>
+                                    <li><a href="#">Request</a>
+                                        <ul class="sub-menu">
+                                            <li class="menu-item"></liclass><a href="/service_center/">Service Center</a>
+                                            <!-- <li class="menu-item"></liclass><a href="/servicerequest/">Request</a> -->
+                                            <li class="menu-item"><a href="/requestdetails/">Request Details</a></li>
+                                            
+                                        </ul>
+                                    </li>
+                                    <li><a href="#">sell Details</a>
+                                        <ul class="sub-menu">
+                                            <li class="menu-item"><a href="/sell_vechile/"> Add-Vehicles </a></li>
+                                            <li class="menu-item"><a href="/vechile_list/"> Vehicles -Details</a></li>
+                                             <!-- <li class="menu-item"><a href="/vechile_buylist/">Sell Details</a></li> -->
+                                        </ul>
+                                    </li>                              
+                                    <li><a href="/reply">Chat</a></li>
+                                    <!-- <li><a href="/userfeedback">Add Feedback</a></li> -->
+                                    <li><a href="/">Log out</a></li>
+                                </ul>
+                            </div>
+
+                           
+                           
+
+                            <div class="aside_open d-none d-xl-block">
+                                <div class="aside-open--inner">
+                                    <span></span>
+                                    <span></span>
+                                    <span></span>
+                                </div>
+                            </div>
+
+                            <button type="button" class="mr_menu_toggle d-xl-none">
+                                <i class="bi bi-list"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+			</div>
+		</header>
+        <!-- End Main Header -->			
+
+        <!-- Mobile Responsive Menu -->
+		<div class="mr_menu">
+			<button type="button" class="mr_menu_close"><i class="bi bi-x-lg"></i></button>
+            <div class="logo"></div> <!-- Keep this div empty. Logo will come here by JavaScript -->
+			<div class="mr_navmenu"></div> <!-- Keep this div empty. Menu will come here by JavaScript -->
+		</div>
+
+        <div class="aside_info_wrapper">
+			<button class="aside_close"><i class="bi bi-x-lg"></i></button>
+            <div class="aside_logo">
+                <a href=""><img src="/static/assets/img/logo.svg" alt="logo"></a>
+            </div>
+			<div class="aside_info_inner">
+
+                <p>When you bring your vehicle to Ducatibox Car Mechanic Center, you can rest easy knowing that your vehicle is in professional hands.</p>
+
+                <div class="aside_info_inner_box">
+                    <div class="wptb-office">
+                        <div class="wptb-item--inner">
+                            <div class="wptb-item--subtitle">
+                                Call Us Anytime
+                            </div>
+                            <h5 class="wptb-item--title"><a href="tel:+12345677345">+123 45677345</a></h5>
+                        </div>
+                    </div>
+
+                    <div class="wptb-office">
+                        <div class="wptb-item--inner">
+                            <div class="wptb-item--subtitle">
+                                SEND US MAIL
+                            </div>
+                            <h5 class="wptb-item--title"><a href="mailto:ducatiboxcar@email.com">ducatiboxcar@email.com</a></h5>
+                        </div>
+                    </div>
+
+                    <div class="wptb-office">
+                        <div class="wptb-item--inner">
+                            <div class="wptb-item--subtitle">
+                                VISIT OUR WORKSHOP
+                            </div>
+                            <h5 class="wptb-item--title"><a href="#">17110 116th Ave SE Unit A
+                                Renton, WA 98058-5055</a></h5>
+                        </div>
+                    </div>
+                </div>
+                <div class="social_sites">
+                    <ul class="d-flex align-items-center">
+                        <li><a href="#"><i class="bi bi-facebook"></i></a></li>
+                        <li><a href="#"><i class="bi bi-twitter-x"></i></a></li>
+                        <li><a href="#"><i class="bi bi-instagram"></i></a></li>
+                        <li><a href="#"><i class="bi bi-linkedin"></i></a></li>
+                    </ul>
+                </div>
+			</div>
+		</div>
+        
+        <!-- Main Wrapper-->
+        <main class="wrapper">
+            <!-- Slider Section -->
+            <section class="wptb-slider p-0">
+				<div class="swiper-container swiper-main-slider">    
+                    <!-- swiper slides -->
+                    <div class="swiper-wrapper">
+                        <!-- Slide One -->
+                        <div class="swiper-slide">
+                            <div class="wptb-slider--item">
+                                <div class="wptb-slider--image" style="background-image: url('/static/assets/img/slider/1.jpg');"></div>
+                                <div class="container">
+                                    <div class="wptb-slider--inner">
+                                        <div class="row">
+                                            <!-- Content Column -->
+                                            <div class="col-xxl-7 col-lg-6 col-md-10 col-sm-12">
+                                                <div class="wptb-heading">
+                                                    <div class="wptb-item--inner">
+                                                        <h6 class="wptb-item--subtitle"> BEST AUTOMIBILE DETAILING WORKSHOP </h6>
+                                                        <h1 class="wptb-item--title"> One Stop Solution For Car Maintenance Repair & Detailing
+                                                            </h1>
+                                                        <div class="wptb-item--button"> 
+                                                            <!-- <a class="btn-two" href="#">
+                                                                <div class="btn-wrap">
+                                                                    <span class="text-first"> Contact Us </span> 
+                                                                    <span class="text-second"> <i class="bi bi-plus"></i> </span> 
+                                                                </div> 
+                                                            </a> -->
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                        <div class="wptb-item-layer wptb-item-layer-one">
+                                            <img src="/static/assets/img/slider/layer-1.png" alt="img">
+                                        </div>
+                                        <div class="wptb-item-layer wptb-item-layer-two">
+                                            <img src="/static/assets/img/slider/layer-2.png" alt="img">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- End Slide One -->
+
+                        <!-- Slide Two -->
+                        <div class="swiper-slide">
+                            <div class="wptb-slider--item">
+                                <div class="wptb-slider--image" style="background-image: url('/static/assets/img/slider/2.jpg');"></div>
+                                <div class="container">
+                                    <div class="wptb-slider--inner">
+                                        <div class="row">
+                                            <!-- Content Column -->
+                                            <div class="col-xxl-7 col-lg-6 col-md-10 col-sm-12">
+                                                <div class="wptb-heading">
+                                                    <div class="wptb-item--inner">
+                                                        <h6 class="wptb-item--subtitle"> BEST AUTOMIBILE DETAILING WORKSHOP </h6>
+                                                        <h1 class="wptb-item--title"> Car Maintenance Repair and Detailing with expert hands</h1>
+                                                        <div class="wptb-item--button"> 
+                                                            <!-- <a class="btn-two" href="#">
+                                                                <div class="btn-wrap">
+                                                                    <span class="text-first"> Contact Us </span> 
+                                                                    <span class="text-second"> <i class="bi bi-plus"></i> </span> 
+                                                                </div> 
+                                                            </a> -->
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                        <div class="wptb-item-layer wptb-item-layer-one">
+                                            <img src="/static/assets/img/slider/layer-1.png" alt="img">
+                                        </div>
+                                        <div class="wptb-item-layer wptb-item-layer-two">
+                                            <img src="/static/assets/img/slider/layer-2.png" alt="img">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- End Slide Two -->
+
+                        <!-- Slide Three -->
+                        <div class="swiper-slide">
+                            <div class="wptb-slider--item">
+                                <div class="wptb-slider--image" style="background-image: url('/static/assets/img/slider/3.jpg');"></div>
+                                <div class="container">
+                                    <div class="wptb-slider--inner">
+                                        <div class="row">
+                                            <!-- Content Column -->
+                                            <div class="col-xxl-7 col-lg-6 col-md-10 col-sm-12">
+                                                <div class="wptb-heading">
+                                                    <div class="wptb-item--inner">
+                                                        <h6 class="wptb-item--subtitle"> BEST AUTOMIBILE DETAILING WORKSHOP </h6>
+                                                        <h1 class="wptb-item--title"> Best Place for Car Maintenance and Detailing</h1>
+                                                        <div class="wptb-item--button"> 
+                                                            <!-- <a class="btn-two" href="#">
+                                                                <div class="btn-wrap">
+                                                                    <span class="text-first"> Contact Us </span> 
+                                                                    <span class="text-second"> <i class="bi bi-plus"></i> </span> 
+                                                                </div> 
+                                                            </a> -->
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                        <div class="wptb-item-layer wptb-item-layer-one">
+                                            <img src="/static/assets/img/slider/layer-1.png" alt="img">
+                                        </div>
+                                        <div class="wptb-item-layer wptb-item-layer-two">
+                                            <img src="/static/assets/img/slider/layer-2.png" alt="img">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- End Slide Three -->
+                    </div>
+
+                    <!-- pagination dots -->
+                    <div class="wptb-swiper-dots">
+                        <div class="swiper-pagination"></div>
+                    </div>
+                    <!-- !pagination dots -->
+                </div>
+			</section>
+
+
+            <!-- Services Grid -->
+            <section class="wptb-service-one z-index-2 bg-image-2 position-relative" style="background-image: url('assets/img/background/bg-1.png');">
+                <div class="wptb-item-layer wptb-item-layer-four slide-top-to-bottom">
+                    <img src="/static/assets/img/more/object4.png" alt="img">
+                </div>
+                <div class="container">
+                    <div class="wptb-heading">
+                        <div class="wptb-item--inner">
+                            <div class="row align-items-center">
+                                <div class="col-lg-7 col-md-7">
+                                    <h6 class="wptb-item--subtitle">
+                                        Our Service List
+                                    </h6>
+                                    <h1 class="wptb-item--title"> Providing All Types of <br>
+                                        Car <span>Maintenance</span> Services</h1>
+                                    <div class="wptb-item--divider"></div>
+                                </div>
+                                <div class="col-lg-5 col-md-5">
+                                    <div class="wptb-item--button text-md-end">
+                                        <!-- <a class="btn-two" href="services-1.html">
+                                            <span class="btn-wrap">
+                                                <span class="text-first">All Services</span>
+                                                <span class="text-second"> <i class="bi bi-plus"></i> </span>
+                                            </span>
+                                        </a> -->
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="row">
+                        <div class="col-lg-4 col-sm-6">
+                            <div class="wptb-image-box1 wow fadeInLeft">
+                                <div class="wptb-item--inner">
+                                    <div class="wptb-item--holder">
+                                        <h3 class="wptb-item--title"><a href="service-details.html">Ceramic Coating</a></h3>
+                                        <p class="wptb-item--description">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod </p>
+                                        
+                                        <div class="wptb-item--icon">
+                                            <svg xmlns="http://www.w3.org/2000/svg" width="79" height="79" viewBox="0 0 79 79" fill="none">
+                                                <g clip-path="url(#clip0_1_48522)">
+                                                  <path fill-rule="evenodd" clip-rule="evenodd" d="M39.1641 0.163086C60.7032 0.163086 78.1641 17.624 78.1641 39.1631C78.1641 60.7022 60.7032 78.1631 39.1641 78.1631C17.6249 78.1631 0.164062 60.7022 0.164062 39.1631C0.164062 17.624 17.6249 0.163086 39.1641 0.163086ZM54.6553 38.5149C53.3826 38.5149 52.3517 39.5467 52.3517 40.8198C52.3517 42.0925 53.3826 43.1244 54.6553 43.1244C55.928 43.1244 56.9635 42.0925 56.9635 40.8198C56.9635 39.5467 55.928 38.5149 54.6553 38.5149ZM23.6728 38.5149C22.4002 38.5149 21.3647 39.5467 21.3647 40.8198C21.3647 42.0925 22.4002 43.1244 23.6728 43.1244C24.9455 43.1244 25.9764 42.0925 25.9764 40.8198C25.9764 39.5467 24.9455 38.5149 23.6728 38.5149ZM21.4923 31.511H56.8356L53.2137 22.0275C52.94 21.3067 52.4883 20.7243 51.9318 20.3279C51.389 19.9419 50.7321 19.7262 50.0251 19.7262H28.3029C27.5958 19.7262 26.9389 19.9419 26.3961 20.3279C25.8396 20.7243 25.3881 21.3067 25.1143 22.0275L21.4923 31.511ZM58.4322 26.8577L59.6092 29.9323H60.5443C60.599 29.9323 60.6584 29.9072 60.6948 29.8666C60.7359 29.8255 60.7632 29.7708 60.7632 29.712V27.0786C60.7632 27.0192 60.7358 26.9645 60.6948 26.924C60.6582 26.8834 60.599 26.8578 60.5443 26.8578H58.4322V26.8577ZM18.7189 29.9323L19.8958 26.8577H17.7838C17.7246 26.8577 17.6697 26.8833 17.6287 26.9238C17.5922 26.9645 17.5649 27.0192 17.5649 27.0784V29.7118C17.5649 29.7707 17.5923 29.8253 17.6287 29.8665C17.6743 29.907 17.7246 29.9321 17.7838 29.9321H18.7189V29.9323ZM39.1641 39.686C33.0697 39.686 28.1295 44.6262 28.1295 50.7219C28.1295 52.2624 28.4442 53.7289 29.0145 55.0608L31.7559 52.3174C31.5962 51.5502 31.5597 50.7624 31.6464 49.9859C32.0068 46.7699 34.543 44.1018 37.7407 43.5828C39.5699 43.2854 41.4858 43.7017 43.0185 44.7422L37.6723 47.8304V51.529L40.8746 53.3779L46.2208 50.2897C46.3667 52.3314 45.6597 54.422 44.0951 55.9835C42.2796 57.7992 39.748 58.461 37.4124 57.9706L34.607 60.7751C35.9938 61.4064 37.5401 61.7577 39.1641 61.7577C45.2584 61.7577 50.1986 56.817 50.1986 50.7219C50.1986 44.6262 45.2584 39.686 39.1641 39.686ZM17.7838 48.9478V55.4176C17.7838 56.1834 18.4088 56.8083 19.175 56.8083H23.8005C24.5669 56.8083 25.1919 56.1834 25.1919 55.4176V53.2298C25.0459 52.416 24.9728 51.5776 24.9728 50.7219C24.9728 42.8836 31.327 36.5285 39.1639 36.5285C47.0008 36.5285 53.355 42.8836 53.355 50.7219C53.355 51.5776 53.2821 52.4161 53.1361 53.2302V55.4176C53.1361 56.1834 53.761 56.8083 54.5275 56.8083H59.1529C59.9192 56.8083 60.5443 56.1834 60.5443 55.4176V48.9478C61.9311 47.9789 62.8479 46.3688 62.8479 44.5523V38.6951C62.8479 37.15 62.5924 35.8291 62.013 34.3958L61.4382 32.9685C62.0085 32.8107 62.5193 32.5064 62.93 32.0991C63.5412 31.4874 63.9199 30.6425 63.9199 29.712V27.0786C63.9199 26.1475 63.5414 25.3032 62.93 24.6915C62.3188 24.0803 61.4702 23.7002 60.5443 23.7002H57.2281L56.1606 20.9049C55.6633 19.5944 54.8195 18.5173 53.7566 17.7623C52.6847 16.9965 51.3938 16.5685 50.0253 16.5685H28.3029C26.9298 16.5685 25.6434 16.9965 24.5715 17.7623C23.5086 18.5173 22.6648 19.5942 22.1675 20.9049L21.1001 23.7002H17.7838C16.8533 23.7002 16.0093 24.0797 15.3981 24.6915C14.7868 25.3033 14.4082 26.1476 14.4082 27.0786V29.712C14.4082 30.6425 14.7868 31.4874 15.3981 32.0991C15.8041 32.5064 16.3197 32.8107 16.8897 32.9685L16.3149 34.3958C15.7356 35.8291 15.4801 37.1502 15.4801 38.6951V44.5523C15.4802 46.3687 16.3971 47.9789 17.7838 48.9478Z" fill="#D70006"/>
+                                                </g>
+                                                <defs>
+                                                  <clipPath>
+                                                    <rect width="78" height="78" fill="white" transform="translate(0.164062 0.163086)"/>
+                                                  </clipPath>
+                                                </defs>
+                                            </svg>
+                                        </div>
+                                        
+                                        <div class="wptb-item--image">
+                                            <a href="#" class="wptb-item-link"><img src="/static/assets/img/services/1.jpg" alt="img"></a>
+                                        </div>
+                                        
+                                        <div class="wptb-item--button">
+                                            <!-- <a class="btn-three black" href="service-details.html">
+                                                <span class="btn-wrap">
+                                                    <span class="text-first">Get Services</span>
+                                                    <span class="text-second">Get Services</span>
+                                                </span>
+                                            </a> -->
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-lg-4 col-sm-6">
+                            <div class="wptb-image-box1 wow fadeInLeft">
+                                <div class="wptb-item--inner">
+                                    <div class="wptb-item--holder">
+                                        <h3 class="wptb-item--title"><a href="service-details.html">Engine Oil Changing</a></h3>
+                                        <p class="wptb-item--description">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod </p>
+                                        
+                                        <div class="wptb-item--icon">
+                                            <svg xmlns="http://www.w3.org/2000/svg" width="78" height="78" viewBox="0 0 78 78" fill="none">
+                                                <g clip-path="url(#clip0_1_48540)">
+                                                  <path fill-rule="evenodd" clip-rule="evenodd" d="M39 0C60.5391 0 78 17.4609 78 39C78 60.5391 60.5391 78 39 78C17.4609 78 0 60.5391 0 39C0 17.4609 17.4609 0 39 0ZM32.5406 42.9878V47.0526C32.5406 47.7983 33.145 48.4033 33.8904 48.4033C34.6363 48.4033 35.2406 47.7985 35.2406 47.0526V42.9878C35.2406 42.242 34.6363 41.6375 33.8904 41.6375C33.1451 41.6375 32.5406 42.2419 32.5406 42.9878ZM37.9357 42.9878V47.0526C37.9357 47.7983 38.5401 48.4033 39.2855 48.4033C40.0314 48.4033 40.6357 47.7985 40.6357 47.0526V42.9878C40.6357 42.242 40.0314 41.6375 39.2855 41.6375C38.5401 41.6375 37.9357 42.2419 37.9357 42.9878ZM27.1443 42.9878V47.0526C27.1443 47.7983 27.7488 48.4033 28.4945 48.4033C29.2398 48.4033 29.8443 47.7985 29.8443 47.0526V42.9878C29.8443 42.242 29.2398 41.6375 28.4945 41.6375C27.7488 41.6375 27.1443 42.2419 27.1443 42.9878ZM20.6414 42.9928C19.5533 42.9928 18.6703 43.8755 18.6703 44.9643C18.6703 46.0526 19.5535 46.9348 20.6414 46.9348C21.7302 46.9348 22.6128 46.0526 22.6128 44.9643C22.6128 43.8755 21.7302 42.9928 20.6414 42.9928ZM16.4086 35.6536L17.4112 33.0248H15.609C15.5584 33.0248 15.5113 33.0463 15.4763 33.0815C15.4426 33.116 15.4202 33.1627 15.4202 33.2132V35.4653C15.4202 35.5159 15.4426 35.5625 15.4772 35.5976C15.5113 35.6323 15.5584 35.6536 15.609 35.6536H16.4086ZM53.6006 56.2313V41.1065C53.6006 40.195 52.8616 39.4561 51.9497 39.4561C51.0388 39.4561 50.2998 40.195 50.2998 41.1065V56.2313C50.2998 57.1426 51.0388 57.8817 51.9497 57.8817C52.8616 57.8817 53.6006 57.1428 53.6006 56.2313ZM41.6685 24.3404C41.6685 27.9469 43.5251 31.119 46.3354 32.9546V58.9848C46.3354 61.6127 48.4784 63.7562 51.1063 63.7562H52.7941C55.4216 63.7562 57.5655 61.6127 57.5655 58.9848V32.9546C60.3744 31.119 62.2324 27.9469 62.2324 24.3404C62.2324 21.239 60.8589 18.4592 58.6881 16.5739L56.4424 24.9536L51.4256 26.2979L47.7528 22.6249L49.9985 14.244C45.2529 15.1562 41.6685 19.3291 41.6685 24.3404ZM15.609 51.9147V57.4473C15.609 58.1019 16.1436 58.6365 16.7982 58.6365H20.7526C21.4072 58.6365 21.9418 58.1019 21.9418 57.4473V52.7344H43.0345V37.0039H18.7799L21.8753 28.8938C22.1103 28.2776 22.4952 27.7794 22.971 27.4405C23.435 27.1108 23.9969 26.926 24.6014 26.926H38.6146C38.4522 26.0831 38.3669 25.2176 38.3669 24.3406C38.3669 24.3023 38.3682 24.264 38.3691 24.2262H24.6014C23.4305 24.2262 22.3298 24.5919 21.4101 25.247C20.5032 25.8925 19.7824 26.8134 19.3542 27.9342L18.4423 30.3249H15.6091C14.8131 30.3249 14.091 30.6493 13.5679 31.1721C13.0457 31.6948 12.7209 32.4179 12.7209 33.2134V35.4655C12.7209 36.2615 13.0457 36.9841 13.5679 37.5067C13.9169 37.8553 14.3529 38.1154 14.841 38.2503L14.3511 39.4709C13.858 40.6967 13.639 41.8261 13.639 43.1471V48.1557C13.6389 49.7092 14.4202 51.0864 15.609 51.9147Z" fill="white"/>
+                                                </g>
+                                                <defs>
+                                                  <clipPath>
+                                                    <rect width="78" height="78" fill="white"/>
+                                                  </clipPath>
+                                                </defs>
+                                            </svg>
+                                        </div>
+                                        
+                                        <div class="wptb-item--image">
+                                            <a href="#" class="wptb-item-link"><img src="/static/assets/img/services/2.jpg" alt="img"></a>
+                                        </div>
+                                        
+                                        <div class="wptb-item--button">
+                                            <!-- <a class="btn-three black" href="service-details.html">
+                                                <span class="btn-wrap">
+                                                    <span class="text-first">Get Services</span>
+                                                    <span class="text-second">Get Services</span>
+                                                </span>
+                                            </a> -->
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-lg-4 col-sm-6">
+                            <div class="wptb-image-box1 wow fadeInLeft">
+                                <div class="wptb-item--inner">
+                                    <div class="wptb-item--holder">
+                                        <h3 class="wptb-item--title"><a href="service-details.html">Hydro Dripping</a></h3>
+                                        <p class="wptb-item--description">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod </p>
+                                        
+                                        <div class="wptb-item--icon">
+                                            <svg xmlns="http://www.w3.org/2000/svg" width="78" height="78" viewBox="0 0 78 78" fill="none">
+                                                <g clip-path="url(#clip0_1_48558)">
+                                                  <path fill-rule="evenodd" clip-rule="evenodd" d="M39 0C60.5391 0 78 17.4609 78 39C78 60.5392 60.5391 78 39 78C17.4609 78 0 60.5392 0 39C0 17.4609 17.4609 0 39 0ZM33.1371 40.5734V44.6832C33.1371 45.4367 33.7481 46.0481 34.5017 46.0481C35.2554 46.0481 35.8664 45.4367 35.8664 44.6832V40.5734C35.8664 39.8198 35.2554 39.2086 34.5017 39.2086C33.7481 39.2086 33.1371 39.8198 33.1371 40.5734ZM27.683 40.5734V44.6832C27.683 45.4367 28.294 46.0481 29.0477 46.0481C29.8015 46.0481 30.4124 45.4367 30.4124 44.6832V40.5734C30.4124 39.8198 29.8015 39.2086 29.0477 39.2086C28.294 39.2086 27.683 39.8198 27.683 40.5734ZM21.1092 40.5791C20.0088 40.5791 19.1169 41.471 19.1169 42.5714C19.1169 43.672 20.0088 44.5638 21.1092 44.5638C22.2096 44.5638 23.1016 43.672 23.1016 42.5714C23.1016 41.471 22.2096 40.5791 21.1092 40.5791ZM16.8294 33.1599L17.8439 30.5018H16.0217C15.9708 30.5018 15.9233 30.5242 15.8882 30.5591C15.853 30.5945 15.8313 30.6417 15.8313 30.6927V32.9695C15.8313 33.0201 15.853 33.0678 15.8882 33.1026C15.9233 33.138 15.9708 33.1599 16.0217 33.1599H16.8294ZM56.0267 33.4262C55.5122 33.2186 55.1884 32.7533 55.173 32.1983L55.1297 30.6545C55.1091 29.9167 54.5039 29.3279 53.7656 29.3279C52.74 29.3279 51.7146 29.3279 50.6889 29.3279C49.9508 29.3279 49.3455 29.9167 49.3246 30.6545L49.2815 32.1983C49.266 32.7533 48.9424 33.2186 48.4278 33.4262C47.5422 33.7832 46.7115 34.2641 45.9601 34.8531C45.5229 35.1957 44.9576 35.2434 44.469 34.9795L43.1084 34.2437C42.459 33.8925 41.6467 34.1224 41.2774 34.762C40.7646 35.65 40.2518 36.5381 39.739 37.4263C39.37 38.0657 39.5769 38.8841 40.2058 39.2712L41.522 40.0811C41.9943 40.3716 42.2355 40.8842 42.1582 41.4334C42.0917 41.9058 42.0585 42.3825 42.0585 42.8603C42.0585 43.338 42.0918 43.8147 42.1582 44.2871C42.2355 44.8363 41.9943 45.349 41.522 45.6395L40.2058 46.4493C39.5768 46.8363 39.3699 47.6542 39.739 48.2942C40.2517 49.1824 40.7646 50.0704 41.2774 50.9584C41.6467 51.5979 42.459 51.828 43.1084 51.4767L44.469 50.7409C44.9576 50.477 45.5229 50.5247 45.9601 50.8673C46.7115 51.4561 47.5422 51.9372 48.4278 52.2942C48.9424 52.5018 49.2661 52.9675 49.2815 53.522L49.3246 55.0659C49.3455 55.8037 49.9508 56.3925 50.6889 56.3925H53.7656C54.504 56.3925 55.1093 55.8037 55.1297 55.0659L55.173 53.5225C55.1885 52.9675 55.5122 52.5023 56.0267 52.2951C56.9123 51.9377 57.7433 51.4566 58.4951 50.8678C58.9324 50.5251 59.4975 50.4768 59.9861 50.7413L61.3465 51.4767C61.9955 51.828 62.8083 51.5979 63.1771 50.9584C63.69 50.0704 64.2027 49.1822 64.7156 48.2942C65.0849 47.6547 64.8779 46.8363 64.249 46.4493L62.9329 45.6395C62.4605 45.3488 62.219 44.8363 62.2963 44.2867C62.363 43.8147 62.396 43.338 62.396 42.8603C62.396 42.3825 62.3631 41.9058 62.2963 41.4334C62.2195 40.8842 62.4603 40.3716 62.9329 40.0811L64.249 39.2712C64.8779 38.8842 65.0851 38.0657 64.7156 37.4263C64.2027 36.5381 63.69 35.6501 63.1771 34.762C62.8083 34.1224 61.9955 33.8925 61.3465 34.2437L59.9855 34.9795C59.4972 35.2434 58.9316 35.1957 58.4947 34.8531C57.743 34.2641 56.9121 33.7832 56.0267 33.4262ZM52.2272 38.0556C49.5739 38.0556 47.4228 40.2069 47.4228 42.8603C47.4228 45.5135 49.574 47.6649 52.2272 47.6649C54.8803 47.6649 57.0316 45.5136 57.0316 42.8603C57.0316 40.2069 54.8805 38.0556 52.2272 38.0556ZM16.0218 49.5974V55.1902C16.0218 55.8521 16.5619 56.3924 17.224 56.3924H21.2212C21.8833 56.3924 22.4233 55.8521 22.4233 55.1902V50.4263H36.9776L36.7446 50.0226C35.4419 47.7663 36.1749 44.8697 38.394 43.5044L38.6105 43.3712C38.6041 43.2009 38.6012 43.0304 38.6012 42.8601C38.6012 42.6898 38.6042 42.5193 38.6105 42.349L38.394 42.2159C36.1749 40.8505 35.442 37.9539 36.7444 35.6977L37.4217 34.5246H19.2272L22.3563 26.3262C22.5941 25.7035 22.9823 25.2 23.464 24.8573C23.9326 24.5232 24.5004 24.3368 25.1125 24.3368H43.8915C44.5033 24.3368 45.0712 24.5234 45.5398 24.8573C46.0215 25.2 46.4097 25.7035 46.6475 26.3262L47.0895 27.4848C47.7098 26.7895 48.5277 26.2761 49.4532 26.0308L49.1956 25.3561C48.7634 24.2233 48.0344 23.2922 47.1176 22.6394C46.1879 21.9776 45.0756 21.6077 43.8913 21.6077H25.1123C23.9279 21.6077 22.8158 21.9776 21.8859 22.6394C20.9692 23.2922 20.2402 24.2233 19.8079 25.3561L18.8856 27.7727H16.0215C15.2172 27.7727 14.4868 28.1006 13.9582 28.6294C13.4297 29.158 13.1016 29.8882 13.1016 30.6927V32.9695C13.1016 33.7736 13.4296 34.5042 13.9583 35.033C14.3104 35.3848 14.7522 35.6482 15.2456 35.7845L14.7496 37.0182C14.2513 38.257 14.0304 39.3995 14.0304 40.7346V45.7978C14.0304 47.3683 14.8197 48.7604 16.0218 49.5974Z" fill="white"/>
+                                                </g>
+                                                <defs>
+                                                  <clipPath>
+                                                    <rect width="78" height="78" fill="white"/>
+                                                  </clipPath>
+                                                </defs>
+                                            </svg>
+                                        </div>
+                                        
+                                        <div class="wptb-item--image">
+                                            <a href="#" class="wptb-item-link"><img src="/static/assets/img/services/3.jpg" alt="img"></a>
+                                        </div>
+                                        
+                                        <div class="wptb-item--button">
+                                            <!-- <a class="btn-three black" href="service-details.html">
+                                                <span class="btn-wrap">
+                                                    <span class="text-first">Get Services</span>
+                                                    <span class="text-second">Get Services</span>
+                                                </span>
+                                            </a> -->
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Funfacts -->
+            <section class="wptb-funfacts-one has-before-bg py-0">
+                <div class="container">
+                    <div class="wptb-funfacts--inner">
+                        <div class="row">
+                            <div class="col-lg-4 col-md-6 mb-4 mb-lg-0">
+                                <div class="wptb-counter1 style1 wow skewIn">
+                                    <div class="wptb-item--inner">
+                                        <div class="wptb-item--icon">
+                                            <svg xmlns="http://www.w3.org/2000/svg" width="68" height="69" viewBox="0 0 68 69" fill="none">
+                                                <rect width="68" height="68" transform="translate(0 0.5)" fill="white" fill-opacity="0.2"/>
+                                                <path d="M34.5 8C20.478 8 9 19.4815 9 33.5C9 47.522 20.4815 59 34.5 59C48.522 59 60 47.5185 60 33.5C60 19.478 48.5185 8 34.5 8ZM47.0212 52.1989L45.5057 49.5745L42.9182 51.0686L44.4353 53.697C41.8594 54.9689 39.0069 55.7627 35.9941 55.9607V52.9238H33.0059V55.9607C29.9931 55.7623 27.1406 54.9689 24.5647 53.697L26.0818 51.0686L23.4943 49.5745L21.9788 52.1989C19.5407 50.5612 17.4388 48.4593 15.8011 46.0212L18.4255 44.5057L16.9314 41.9178L14.303 43.4353C13.0311 40.8594 12.2377 38.0069 12.0393 34.9941H15.0762V32.0059H12.0393C12.2377 28.9931 13.0311 26.1406 14.303 23.5647L16.9314 25.0818L18.4255 22.4939L15.8011 20.9788C17.4388 18.5403 19.5407 16.4388 21.9788 14.8007L23.4943 17.4255L26.0818 15.9314L24.5647 13.303C27.1406 12.0311 29.9931 11.2377 33.0059 11.0393V14.0762H35.9941V11.0393C39.0069 11.2377 41.8594 12.0311 44.4353 13.3034L42.9182 15.9314L45.5057 17.4255L47.0212 14.8011C49.4593 16.4388 51.5612 18.5407 53.1989 20.9788L50.5745 22.4943L52.0686 25.0822L54.697 23.5647C55.9689 26.1406 56.7627 28.9931 56.9607 32.0059H53.9238V34.9743H56.9607C56.7623 37.9871 55.9689 40.8594 54.697 43.4353L52.0686 41.9182L50.5745 44.5061L53.1989 46.0212C51.5612 48.4593 49.4593 50.5612 47.0212 52.1989Z" fill="white"/>
+                                                <path d="M34.5 17C25.402 17 18 24.1777 18 33C18 41.8223 25.402 49 34.5 49C43.598 49 51 41.8223 51 33C51 24.1777 43.598 17 34.5 17ZM48 33C48 33.817 47.9219 34.6167 47.7734 35.3924L44.966 33.8208C44.9887 33.5477 45 33.2739 45 33C45 32.7261 44.9887 32.4523 44.966 32.1792L47.7734 30.6076C47.9219 31.3833 48 32.183 48 33ZM39 20.658C40.577 21.2 42.0195 22.0186 43.2664 23.0534L40.4637 24.6227C39.9984 24.3102 39.5098 24.0356 39 23.8008V20.658ZM30 20.658V23.8008C29.4902 24.0356 29.0016 24.3102 28.5363 24.6227L25.7336 23.0534C26.9805 22.0186 28.423 21.2 30 20.658ZM24.034 33.8208L21.2266 35.3924C21.0781 34.6167 21 33.817 21 33C21 32.183 21.0781 31.3833 21.2266 30.6076L24.034 32.1792C23.9887 32.7261 23.9887 33.2739 24.034 33.8208ZM30 45.342C28.423 44.8 26.9805 43.9814 25.7336 42.9466L28.5363 41.3773C29.0016 41.6898 29.4902 41.9644 30 42.1992V45.342ZM33 46.0095V40.2011C30.643 39.3909 30.541 39.2822 28.8242 37.8572L23.6359 40.7617C23.0434 39.9841 22.5375 39.1402 22.132 38.2447L27.3188 35.3409C26.8543 32.9117 26.9164 32.7636 27.3188 30.6591L22.132 27.7553C22.5375 26.8598 23.0434 26.0163 23.6359 25.2383L28.8242 28.1428C30.7484 26.5458 30.898 26.5216 33 25.7989V19.9905C33.4926 19.9375 33.993 19.9091 34.5 19.9091C35.007 19.9091 35.5074 19.9375 36 19.9905V25.7989C38.3922 26.6212 38.4895 26.7432 40.1758 28.1428L45.3641 25.2383C45.9566 26.0163 46.4625 26.8598 46.868 27.7553L41.6812 30.6591C42.1457 33.0883 42.0836 33.2364 41.6812 35.3409L46.868 38.2447C46.4625 39.1402 45.9566 39.9837 45.3641 40.7617L40.1758 37.8572C38.2516 39.4542 38.102 39.4788 36 40.2011V46.0095C35.5074 46.0629 35.007 46.0909 34.5 46.0909C33.993 46.0909 33.4926 46.0629 33 46.0095ZM43.2664 42.9466C42.0195 43.9814 40.577 44.8 39 45.342V42.1992C39.5098 41.9644 39.9984 41.6898 40.4637 41.3773L43.2664 42.9466Z" fill="white"/>
+                                                <path d="M39 33C39 30.7944 36.9813 29 34.5 29C32.0187 29 30 30.7944 30 33C30 35.2056 32.0187 37 34.5 37C36.9813 37 39 35.2056 39 33ZM33 33C33 32.2649 33.673 31.6667 34.5 31.6667C35.327 31.6667 36 32.2649 36 33C36 33.7351 35.327 34.3333 34.5 34.3333C33.673 34.3333 33 33.7351 33 33Z" fill="white"/>
+                                            </svg>
+                                        </div>
+                                        <div class="wptb-item--holder">
+                                            <div class="wptb-item--text">Wheel Replacement</div>
+                                            <div class="wptb-item--value"><span class="odometer" data-count="600"></span><span class="suffix">+</span></div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+    
+                            <div class="col-lg-4 col-md-6 mb-4 mb-lg-0">
+                                <div class="wptb-counter1 style1 wow skewIn">
+                                    <div class="wptb-item--inner">
+                                        <div class="wptb-item--icon">
+                                            <svg xmlns="http://www.w3.org/2000/svg" width="50" height="50" viewBox="0 0 50 50" fill="none">
+                                                <g clip-path="url(#clip0_1_55176)">
+                                                <path d="M7.2422 36.6403C5.52864 38.3539 5.52864 41.1424 7.2422 42.8563C8.95577 44.5699 11.7447 44.5699 13.4583 42.8563C15.1722 41.1424 15.1722 38.3539 13.4583 36.6403C11.7443 34.9264 8.95577 34.9267 7.2422 36.6403ZM11.3861 40.7842C10.815 41.3556 9.88541 41.3556 9.31435 40.7842C8.74291 40.2131 8.74291 39.2835 9.31435 38.7124C9.88541 38.141 10.815 38.141 11.3861 38.7124C11.9576 39.2835 11.9576 40.2131 11.3861 40.7842Z" fill="white"/>
+                                                <path d="M47.9516 37.4943L35.7011 25.2441L33.4527 27.4925C33.2402 27.0485 32.9515 26.6388 32.5933 26.2802L31.313 25L36.4011 19.912C40.0983 21.2269 44.283 20.3178 47.0971 17.5037C50.1618 14.439 50.9671 9.74884 49.1006 5.83229L48.2087 3.96042L43.3824 8.78677H41.3102V6.71463L46.1366 1.88827L44.2643 0.996015C40.3482 -0.870135 35.658 -0.0648523 32.5933 2.99988C29.7792 5.8136 28.8701 9.99832 30.185 13.6959L23.0248 20.8557L11.3462 9.1774L13.6052 6.91833L3.9361 0.0114418L0.108814 3.83873L7.01532 13.5082L9.27439 11.2492L20.9531 22.9279L13.7929 30.088C10.0953 28.7731 5.91059 29.6822 3.09687 32.4963C-0.902081 36.4948 -0.902081 43.0016 3.09687 47.0001C5.0313 48.9346 7.6066 50 10.3486 50C13.091 50 15.6663 48.9346 17.6007 47.0001C20.4148 44.186 21.3239 40.0013 20.0089 36.3037L25.097 31.2157L26.3772 32.4959C26.7358 32.8545 27.1455 33.1429 27.5895 33.3557L25.3411 35.6041L37.5913 47.8542C38.9752 49.2378 40.8147 50 42.7716 50C44.7282 50 46.568 49.2378 47.9516 47.8542C49.3352 46.4706 50.097 44.6308 50.097 42.6743C50.097 40.7177 49.3352 38.8779 47.9516 37.4943ZM3.9361 4.15573L4.25272 3.83873L9.08747 7.29217L7.38916 8.99048L3.9361 4.15573ZM33.6801 14.3448L33.2349 13.4106C31.9013 10.6117 32.4761 7.26089 34.665 5.07164C36.3195 3.4172 38.6373 2.68478 40.8795 3.0014L38.3802 5.50079V11.7168H44.5962L47.0952 9.21745C47.4118 11.459 46.6794 13.7775 45.025 15.432C42.8361 17.6209 39.4849 18.1957 36.6864 16.8621L35.7522 16.4169L27.1691 25L25.097 22.9279L33.6801 14.3448ZM16.9591 36.5894C18.2927 39.3879 17.7178 42.7391 15.529 44.928C12.671 47.786 8.0266 47.786 5.16863 44.928C2.31257 42.0719 2.31257 37.4245 5.16863 34.568C6.57129 33.1657 8.45041 32.4257 10.3562 32.4257C12.2273 32.4257 13.3714 33.0727 14.4418 33.5831L23.0252 25L25.097 27.0718L16.5139 35.6548L16.9591 36.5894ZM28.449 30.4241L27.1688 29.1439L29.2409 27.0718L30.5211 28.352C31.0937 28.9246 31.0937 29.8515 30.5211 30.4241C29.9485 30.9967 29.0219 30.9967 28.449 30.4241ZM45.8795 45.7825C45.0494 46.6126 43.9458 47.0696 42.7716 47.0696C41.5975 47.0696 40.4939 46.6126 39.6638 45.7825L29.485 35.6041L31.5572 33.5323L40.6995 42.6746L42.7716 40.6025L33.6293 31.4602L35.7011 29.3881L45.8795 39.5664C46.7095 40.3965 47.1669 41.5005 47.1669 42.6746C47.1669 43.8484 46.7095 44.9524 45.8795 45.7825Z" fill="white"/>
+                                                </g>
+                                                <defs>
+                                                <clipPath id="clip0_1_55176">
+                                                    <rect width="50" height="50" fill="white"/>
+                                                </clipPath>
+                                                </defs>
+                                            </svg>
+                                        </div>
+                                        <div class="wptb-item--holder">
+                                            <div class="wptb-item--text">Interior Remodeling</div>
+                                            <div class="wptb-item--value"><span class="odometer" data-count="250"></span><span class="suffix">+</span></div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="col-lg-4 col-md-6">
+                                <div class="wptb-counter1 style1 wow skewIn">
+                                    <div class="wptb-item--inner">
+                                        <div class="wptb-item--icon">
+                                            <svg xmlns="http://www.w3.org/2000/svg" width="50" height="50" viewBox="0 0 50 50" fill="none">
+                                                <g clip-path="url(#clip0_1_55186)">
+                                                <path d="M35.2539 41.2109V32.4219H50V20.7031H23.5352V17.6262C26.8742 16.9456 29.3945 13.9862 29.3945 10.4492V0H14.7461V10.4492C14.7461 13.9862 17.2665 16.9456 20.6055 17.6262V20.7031H13.1023L0 23.9517V29.1733L13.1023 32.4219H18.2354L21.1651 38.2812H26.4648V41.2109H29.3945V42.6758C29.3945 46.7144 32.6801 50 36.7188 50C40.7574 50 44.043 46.7144 44.043 42.6758V39.7461C44.043 38.9656 44.7731 38.2812 45.6055 38.2812H50V35.3516H45.6055C44.4382 35.3516 43.3254 35.8006 42.4728 36.6158C41.5962 37.4538 41.1133 38.5654 41.1133 39.7461V42.6758C41.1133 45.0989 39.1418 47.0703 36.7188 47.0703C34.2957 47.0703 32.3242 45.0989 32.3242 42.6758V41.2109H35.2539ZM26.4648 2.92969V6.05469H17.6758V2.92969H26.4648ZM17.6758 10.4492V8.98438H26.4648V10.4492C26.4648 12.8723 24.4934 14.8438 22.0703 14.8438C19.6472 14.8438 17.6758 12.8723 17.6758 10.4492ZM32.3242 38.2812H29.3945V32.4219H32.3242V38.2812ZM14.7461 23.6328H38.1836V29.4922H14.7461V23.6328ZM47.0703 29.4922H41.1133V23.6328H47.0703V29.4922ZM2.92969 26.2436L11.8164 24.0402V29.0844L2.92969 26.8814V26.2436ZM22.9755 35.3516L21.5107 32.4219H26.4648V35.3516H22.9755Z" fill="white"/>
+                                                </g>
+                                                <defs>
+                                                <clipPath id="clip0_1_55186">
+                                                    <rect width="50" height="50" fill="white"/>
+                                                </clipPath>
+                                                </defs>
+                                            </svg>
+                                        </div>
+                                        <div class="wptb-item--holder">
+                                            <div class="wptb-item--text">COLOR CORRECTION</div>
+                                            <div class="wptb-item--value"><span class="odometer" data-count="456"></span><span class="suffix">+</span></div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+
+            <!-- About Company -->
+            <section class="wptb-about-company-one bg-image-2" style="background-image: url('/static/assets/img/background/bg-2.png');">
+                <div class="container">
+                    <div class="row pd-top-140">
+                        <div class="col-md-6">
+                            <!-- Single Image -->
+                            <div class="wptb-image-single wow skewIn">
+                                <div class="wptb-item--inner">
+                                    <div class="wptb-item--image">
+                                        <img src="/static/assets/img/more/2.png" alt="img" class="image-main">
+                                    </div>
+
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 mt-5 mt-md-0">
+                            <div class="wptb-about-company--inner">
+                                <div class="wptb-heading">
+                                    <div class="wptb-item--inner">
+                                        <h6 class="wptb-item--subtitle">
+                                            <svg xmlns="http://www.w3.org/2000/svg" width="110" height="110" viewBox="0 0 110 110" fill="none">
+                                                <g clip-path="url(#clip0_1_48600)">
+                                                  <path d="M78.4937 61.3448L78.4936 47.7922C78.4936 47.1684 77.9879 46.6627 77.3642 46.6629L72.8468 46.6629C72.5472 46.6627 72.2599 46.7818 72.0482 46.9936C71.8364 47.2054 71.7173 47.4927 71.7174 47.7922L71.7174 61.3449C71.7174 61.6567 71.8438 61.9392 72.0482 62.1436C72.2525 62.3479 72.5349 62.4744 72.8468 62.4743H77.3642C77.6638 62.4744 77.951 62.3554 78.1628 62.1436C78.3746 61.9318 78.4936 61.6444 78.4937 61.3448ZM73.976 48.9215L76.2349 48.9216L76.235 51.1804H73.976L73.976 48.9215ZM73.976 53.4391L76.235 53.4391L76.235 55.698L73.976 55.698L73.976 53.4391ZM73.976 60.2155L73.976 57.9565L76.235 57.9565V60.2155L73.976 60.2155Z" fill="#D70006"/>
+                                                  <path d="M99.6653 61.7718C99.8075 61.4235 99.7669 61.0273 99.5571 60.7151C99.3474 60.4026 98.9959 60.2155 98.6197 60.2154L82.9658 60.2154L82.9658 48.9216L98.6586 48.9216C99.0337 48.9216 99.3842 48.7355 99.5943 48.4249C99.8043 48.1142 99.8466 47.7194 99.7069 47.3715C98.2983 43.8631 95.9039 40.869 92.783 38.7128C89.5859 36.504 85.8346 35.3311 81.9315 35.3209C81.9066 35.3209 81.8817 35.3217 81.8568 35.3217C81.8501 35.3216 81.8435 35.3208 81.8368 35.3207C81.8257 35.3207 81.8149 35.3221 81.8039 35.3223C76.7236 35.3551 71.9521 37.3482 68.3561 40.9448L62.6852 46.6147L11.1804 46.6153C9.06886 46.6151 7.08338 47.4374 5.59028 48.9305C4.09717 50.4236 3.2747 52.4088 3.2746 54.5205C3.27459 56.7002 4.16106 58.6766 5.59262 60.1082C7.02418 61.5398 9.00061 62.4262 11.1802 62.4263L62.5902 62.4263L68.2609 68.096C71.8881 71.7229 76.7093 73.72 81.8337 73.72C85.732 73.7303 89.4882 72.578 92.696 70.3878C95.8275 68.2498 98.2374 65.2704 99.6653 61.7718ZM96.8975 46.663H82.9659L82.966 37.6157C88.9101 37.9888 94.1594 41.4138 96.8975 46.663ZM69.8592 66.5001C69.8581 66.4989 63.8564 60.4983 63.8564 60.4983C63.6446 60.2865 63.3573 60.1676 63.0578 60.1675L11.1803 60.1675C8.06676 60.1675 5.53342 57.6342 5.53341 54.5206C5.53341 53.0122 6.12099 51.5943 7.18752 50.5277C8.25416 49.4611 9.67209 48.8739 11.1805 48.8739L63.1528 48.8738C63.4523 48.8738 63.7396 48.755 63.9514 48.5432L69.9533 42.5426C72.8631 39.6321 76.6451 37.9114 80.7074 37.6235L80.7074 71.4235C76.6078 71.1552 72.7912 69.432 69.8592 66.5001ZM82.9659 71.4265L82.9659 62.4743L96.8466 62.4743C94.0929 67.672 88.8695 71.0557 82.9659 71.4265Z" fill="#D70006"/>
+                                                  <path d="M14.5669 54.5209C14.5669 53.6158 14.2144 52.765 13.5744 52.1249C12.9344 51.4849 12.0834 51.1325 11.1786 51.1326C9.31025 51.1326 7.79041 52.6524 7.79041 54.5208C7.79041 55.4259 8.14287 56.2767 8.78273 56.9165C9.42269 57.5565 10.2735 57.9089 11.1787 57.909C13.0468 57.9088 14.5668 56.3889 14.5669 54.5209ZM11.1787 55.6501C10.8769 55.6501 10.5934 55.5327 10.38 55.3193C10.1666 55.1059 10.0491 54.8223 10.0491 54.5205C10.0491 53.8978 10.5559 53.3911 11.1786 53.3911C11.4804 53.3911 11.7639 53.5085 11.9773 53.7219C12.1907 53.9353 12.3082 54.2189 12.3082 54.5204C12.3082 55.1434 11.8014 55.6501 11.1787 55.6501Z" fill="#D70006"/>
+                                                  <path d="M61.7383 54.5465C61.7382 52.6783 60.2184 51.1582 58.3501 51.1582L40.222 51.1582C39.5982 51.1582 39.0925 51.6639 39.0926 52.2876C39.0926 52.9114 39.5983 53.417 40.222 53.4169L58.3501 53.4169C58.9728 53.4171 59.4794 53.9236 59.4795 54.5464C59.4795 55.1691 58.9728 55.6759 58.3501 55.6759L18.9996 55.6758C19.0556 55.2948 19.0838 54.909 19.0838 54.5203C19.0838 54.1498 19.058 53.7813 19.0067 53.4169L35.7042 53.4168C36.328 53.4168 36.8337 52.9111 36.8336 52.2875C36.8336 51.6637 36.3279 51.158 35.7042 51.1581L17.5761 51.1581C17.2102 51.1581 16.8671 51.3352 16.6553 51.6337C16.4435 51.9321 16.3893 52.3143 16.5098 52.6597C16.7189 53.259 16.8251 53.885 16.8251 54.5203C16.8251 55.1728 16.714 55.8135 16.4953 56.4245C16.3715 56.7705 16.4236 57.155 16.6351 57.4556C16.6728 57.5091 16.7147 57.5586 16.7601 57.6041C16.97 57.8139 17.2566 57.9348 17.5588 57.9348L58.3503 57.9348C60.2183 57.9349 61.7383 56.4149 61.7383 54.5465Z" fill="#D70006"/>
+                                                </g>
+                                                <defs>
+                                                  <clipPath id="clip0_1_48600">
+                                                    <rect width="77.1019" height="77.1019" fill="white" transform="translate(54.5195) rotate(45)"/>
+                                                  </clipPath>
+                                                </defs>
+                                            </svg>
+                                        </h6>
+                                        <h1 class="wptb-item--title"> We care for Your Car
+                                            just Like You do</h1>
+
+                                        <p class="wptb-item--description">
+                                            When you bring your vehicle to Ducatibox Car Mechanic Center, you can rest easy knowing that your vehicle is in professional hands. We take every possible step to ensure that your experience with us is pleasant and efficient.
+                                        </p>
+                                        <div class="wptb-item--button">
+                                            <!-- <a class="btn-two" href="contact-1.html">
+                                                <span class="btn-wrap">
+                                                    <span class="text-first">Contact Us</span>
+                                                    <span class="text-second"> <i class="bi bi-plus"></i> </span>
+                                                </span>
+                                            </a> -->
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+           
+            
+            <!-- Pricetable -->
+         
+
+            <!-- Our Partners -->
+            <div class="mr-top-90">    
+                <div class="swiper-container swiper-clients">    
+                    <!-- swiper slides -->
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide">
+                            <div class="wptb-partner--image1">
+                                <a href="#">
+                                    <img src="/static/assets/img/clients/logo-01.png" alt="" class="img-fluid">
+                                    <img src="/static/assets/img/clients/logo-01.png" alt="" class="img-fluid">
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="swiper-slide">
+                            <div class="wptb-partner--image1">
+                                <a href="#">
+                                    <img src="/static/assets/img/clients/logo-02.png" alt="" class="img-fluid">
+                                    <img src="/static/assets/img/clients/logo-02.png" alt="" class="img-fluid">
+                                </a>
+                            </div>
+                        </div>
+                        
+                        <div class="swiper-slide">
+                            <div class="wptb-partner--image1">
+                                <a href="#">
+                                    <img src="/static/assets/img/clients/logo-03.png" alt="" class="img-fluid">
+                                    <img src="/static/assets/img/clients/logo-03.png" alt="" class="img-fluid">
+                                </a>
+                            </div>
+                        </div>
+                        
+                        <div class="swiper-slide">
+                            <div class="wptb-partner--image1">
+                                <a href="#">
+                                    <img src="/static/assets/img/clients/logo-04.png" alt="" class="img-fluid">
+                                    <img src="/static/assets/img/clients/logo-04.png" alt="" class="img-fluid">
+                                </a>
+                            </div>
+                        </div>
+                        
+                        <div class="swiper-slide">
+                            <div class="wptb-partner--image1">
+                                <a href="#">
+                                    <img src="/static/assets/img/clients/logo-05.png" alt="" class="img-fluid">
+                                    <img src="/static/assets/img/clients/logo-05.png" alt="" class="img-fluid">
+                                </a>
+                            </div>
+                        </div>
+                        
+                        <div class="swiper-slide">
+                            <div class="wptb-partner--image1">
+                                <a href="#">
+                                    <img src="/static/assets/img/clients/logo-06.png" alt="" class="img-fluid">
+                                    <img src="/static/assets/img/clients/logo-06.png" alt="" class="img-fluid">
+                                </a>
+                            </div>
+                        </div>
+                        
+                        <div class="swiper-slide">
+                            <div class="wptb-partner--image1">
+                                <a href="#">
+                                    <img src="/static/assets/img/clients/logo-02.png" alt="" class="img-fluid">
+                                    <img src="/static/assets/img/clients/logo-02.png" alt="" class="img-fluid">
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- !swiper slides -->
+                </div>
+            </div>
+
+            <!-- Service Carousel -->
+            <section class="wptb-service-carousel pb-0">
+                <div class="swiper-container swiper-imagebox">    
+                    <!-- swiper slides -->
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide">
+                            <div class="wptb-image-box3 wow fadeInLeft">
+                                <div class="wptb-item--inner">
+                                    <div class="wptb-item--image">
+                                        <img src="/static/assets/img/services/10.jpg" alt="img">
+                                        <div class="wptb-item--button"> 
+                                            <a class="btn-three" href="#"> 
+                                                <span class="btn-wrap">
+                                                    <span class="text-first"><i class="bi bi-arrow-right"></i></span>
+                                                    <span class="text-second"><i class="bi bi-arrow-right"></i></span>
+                                                </span>
+                                            </a>
+                                        </div>
+                                    </div>
+                                    <div class="wptb-item--holder">
+                                        <div class="wptb-item--wrap-content">
+                                            <p class="wptb-item--description"> Repair</p>
+                                            <h2 class="wptb-item--title"><a href="case-details.html">Wheel Replacement</a></h2>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="swiper-slide">
+                            <div class="wptb-image-box3 wow fadeInLeft">
+                                <div class="wptb-item--inner">
+                                    <div class="wptb-item--image">
+                                        <img src="/static/assets/img/services/11.jpg" alt="img">
+                                        <div class="wptb-item--button"> 
+                                            <a class="btn-three" href="#"> 
+                                                <span class="btn-wrap">
+                                                    <span class="text-first"><i class="bi bi-arrow-right"></i></span>
+                                                    <span class="text-second"><i class="bi bi-arrow-right"></i></span>
+                                                </span>
+                                            </a>
+                                        </div>
+                                    </div>
+                                    <div class="wptb-item--holder">
+                                        <div class="wptb-item--wrap-content">
+                                            <p class="wptb-item--description"> Wash</p>
+                                            <h2 class="wptb-item--title"><a href="case-details.html">Vehicle Wash</a></h2>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="swiper-slide">
+                            <div class="wptb-image-box3 wow fadeInLeft">
+                                <div class="wptb-item--inner">
+                                    <div class="wptb-item--image">
+                                        <img src="/static/assets/img/services/12.jpg" alt="img">
+                                        <div class="wptb-item--button"> 
+                                            <a class="btn-three" href="#"> 
+                                                <span class="btn-wrap">
+                                                    <span class="text-first"><i class="bi bi-arrow-right"></i></span>
+                                                    <span class="text-second"><i class="bi bi-arrow-right"></i></span>
+                                                </span>
+                                            </a>
+                                        </div>
+                                    </div>
+                                    <div class="wptb-item--holder">
+                                        <div class="wptb-item--wrap-content">
+                                            <p class="wptb-item--description"> Service</p>
+                                            <h2 class="wptb-item--title"><a href="case-details.html">Engine Servicing</a></h2>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="swiper-slide">
+                            <div class="wptb-image-box3 wow fadeInLeft">
+                                <div class="wptb-item--inner">
+                                    <div class="wptb-item--image">
+                                        <img src="/static/assets/img/services/13.jpg" alt="img">
+                                        <div class="wptb-item--button"> 
+                                            <a class="btn-three" href="#"> 
+                                                <span class="btn-wrap">
+                                                    <span class="text-first"><i class="bi bi-arrow-right"></i></span>
+                                                    <span class="text-second"><i class="bi bi-arrow-right"></i></span>
+                                                </span>
+                                            </a>
+                                        </div>
+                                    </div>
+                                    <div class="wptb-item--holder">
+                                        <div class="wptb-item--wrap-content">
+                                            <p class="wptb-item--description"> Oiling</p>
+                                            <h2 class="wptb-item--title"><a href="case-details.html">Engine Oil Change</a></h2>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+           
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer style1">
+            <div class="footer-top">
+                <div class="container">
+                    <div class="footer--inner">
+                    <div class="wptb-banner3">
+                        <div class="row align-items-center">
+                            <!-- Left Box -->
+                            <div class="col-lg-6 col-md-6 mb-4 mb-md-0">
+                                <div class="wptb-heading">
+                                    <div class="wptb-item--inner">
+                                        <h6 class="wptb-item--subtitle">
+                                            <svg xmlns="http://www.w3.org/2000/svg" width="70" height="18" viewBox="0 0 70 18" fill="none">
+                                                <g clip-path="url(#clip0_1_43179)">
+                                                  <path d="M30.4781 0.857422H21.0473L3.69531 18.0003H13.1261L30.4781 0.857422Z" fill="white"/>
+                                                  <path d="M48.6968 0.857422H39.2661L21.9141 18.0003H31.3448L48.6968 0.857422Z" fill="white"/>
+                                                  <path d="M66.9195 0.857422H57.4806L40.1367 18.0003H49.5594L66.9195 0.857422Z" fill="white"/>
+                                                </g>
+                                                <defs>
+                                                  <clipPath id="clip0_1_43179">
+                                                    <rect width="70" height="17.1429" fill="white" transform="translate(0 0.857422)"/>
+                                                  </clipPath>
+                                                </defs>
+                                            </svg>
+                                            IF ANY CAR REALATED ISSUES ARE BOTHERING 
+                                        </h6>
+                                        <h1 class="wptb-item--title"> GIVE A CALL TO DUCATIBOX</h1>
+                                    </div>
+                                </div>                                
+                            </div>
+                            
+                            <!-- Right Box -->
+                            <div class="col-lg-6 col-md-6">
+                                <div class="d-flex align-items-center gap-4">
+                                    <div class="wptb-image-single wow fadeInUp d-none d-lg-block">
+                                        <div class="wptb-item--inner">
+                                            <div class="wptb-item--image">
+                                                <img src="/static/assets/img/more/1.png" alt="img">
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="wptb-icon-box1 live-chat">
+                                        <div class="wptb-item--inner flex-start">
+                                            <div class="wptb-item--icon">
+                                                <svg xmlns="http://www.w3.org/2000/svg" width="36" height="35" viewBox="0 0 36 35" fill="none">
+                                                    <path fill-rule="evenodd" clip-rule="evenodd" d="M22.9268 20.5991C22.0141 19.6831 20.5336 19.6823 19.6201 20.5991L19.6172 20.602C19.143 21.0779 18.3743 21.0784 17.9003 20.6027C17.0858 19.7854 16.0287 18.7244 15.2142 17.907C14.7402 17.4313 14.7407 16.6599 15.215 16.1839L15.2179 16.181C16.1313 15.2643 16.1306 13.7785 15.2179 12.8625C14.8047 12.4478 14.34 11.9815 13.9055 11.5454C13.379 11.0159 12.6635 10.719 11.9183 10.7189C11.1726 10.7193 10.4578 11.0162 9.93062 11.5452L9.0091 12.4701C7.85245 13.6309 7.53171 15.3883 8.20291 16.8846L8.20482 16.8899C10.2592 21.2294 14.4347 25.4234 18.9171 27.5713L18.9197 27.5729C20.4104 28.2635 22.167 27.9506 23.3269 26.7907C23.6323 26.5134 23.9421 26.2035 24.2394 25.9053C24.7665 25.3762 25.0623 24.6589 25.0628 23.9105C25.0626 23.1626 24.7668 22.4445 24.2392 21.9161C23.8047 21.4801 23.34 21.0137 22.9268 20.5991ZM22.1323 21.3964L23.4447 22.7135C23.7612 23.0311 23.9383 23.4616 23.9382 23.9103C23.9386 24.3596 23.7603 24.7899 23.4441 25.1072C23.1573 25.3951 22.8583 25.6962 22.558 25.9683L22.5374 25.988C21.7113 26.817 20.4586 27.0414 19.3974 26.551C15.1422 24.511 11.1759 20.5317 9.22594 16.417C8.74891 15.3487 8.97887 14.0955 9.80433 13.2682L10.7259 12.3433C11.042 12.026 11.4708 11.8471 11.9185 11.8475C12.3656 11.8474 12.7945 12.0251 13.111 12.3428L14.4234 13.6599C14.8974 14.1356 14.8969 14.907 14.4226 15.383L14.4197 15.3858C13.5063 16.3026 13.5065 17.789 14.4197 18.7044L17.1058 21.4001C18.0179 22.3166 19.499 22.3168 20.4125 21.4001L20.4154 21.3972C20.8896 20.9212 21.6577 20.9213 22.1323 21.3964Z" fill="white"/>
+                                                    <path fill-rule="evenodd" clip-rule="evenodd" d="M18.5625 15.8068C19.494 15.8068 20.25 16.5655 20.25 17.5003C20.25 17.8119 20.502 18.0648 20.8125 18.0648C21.123 18.0648 21.375 17.8119 21.375 17.5003C21.375 15.9423 20.115 14.6777 18.5625 14.6777C18.252 14.6777 18 14.9306 18 15.2423C18 15.5539 18.252 15.8068 18.5625 15.8068Z" fill="white"/>
+                                                    <path fill-rule="evenodd" clip-rule="evenodd" d="M18.5625 12.4196C21.357 12.4196 23.625 14.6957 23.625 17.5002C23.625 17.8118 23.877 18.0647 24.1875 18.0647C24.498 18.0647 24.75 17.8118 24.75 17.5002C24.75 14.0725 21.978 11.2905 18.5625 11.2905C18.252 11.2905 18 11.5434 18 11.855C18 12.1667 18.252 12.4196 18.5625 12.4196Z" fill="white"/>
+                                                    <path fill-rule="evenodd" clip-rule="evenodd" d="M18.5625 9.03235C23.2189 9.03235 27 12.827 27 17.5001C27 17.8117 27.252 18.0646 27.5625 18.0646C27.873 18.0646 28.125 17.8117 28.125 17.5001C28.125 12.2038 23.8399 7.90332 18.5625 7.90332C18.252 7.90332 18 8.15622 18 8.46784C18 8.77945 18.252 9.03235 18.5625 9.03235Z" fill="white"/>
+                                                </svg>
+                                            </div>
+                                            <div class="wptb-item--holder">
+                                                <p class="wptb-item--description">Need Help</p>
+                                                <h5 class="wptb-item--title"> <a href="tel:+455787891155">+ 455 7878 911 55</a></h5>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    
+                        <div class="row">
+                            <div class="col-xl-3 mb-5 mb-xl-0">
+                                <div class="logo mr-bottom-30">
+                                    <a href="index.html" class=""><img src="assets/img/logo.svg" alt="logo"></a>
+                                </div>
+    
+                                <div class="wptb-icon-box1 footer-contact-style mr-bottom-30">
+                                    <div class="wptb-item--inner flex-start">
+                                        <div class="wptb-item--holder">
+                                            <p class="wptb-item--description">Call Us Anytime</p>
+                                            <h5 class="wptb-item--title"><a href="tel:12345677345">+123 45677345</a></h5>
+                                        </div>
+                                    </div>
+                                </div>
+    
+                                <div class="wptb-icon-box1 footer-contact-style address mr-bottom-30">
+                                    <div class="wptb-item--inner flex-start">
+                                        <div class="wptb-item--holder">
+                                            <p class="wptb-item--description">VISIT OUR LOCATION</p>
+                                            <h5 class="wptb-item--title">17110 116th Ave SE Unit A
+                                                Renton, WA 98058-5055</h5>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+    
+                            <div class="col-xl-8 offset-xl-1">
+                                <div class="row">
+                                    <div class="col-md-4 col-sm-6 mb-5 mb-md-0">
+                                        <div class="footer-widget footer-links">
+                                            
+                                            <h5 class="widget-title">Our Services</h5>
+                                            <div class="footer-nav">
+                                                <ul>
+                                                    <li class="menu-item"><a href="#">CAR DETAILING</a></li>
+                                                    <li class="menu-item"><a href="#">GLASS REPLACEMENT</a></li>
+                                                    <li class="menu-item"><a href="#">CERAMIC COATING</a></li>
+                                                    <li class="menu-item"><a href="#">CAR REPAIRING</a></li>
+                                                    <li class="menu-item"><a href="#">ALLIGNMENT FIXING</a></li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                    </div>
+            
+                                    <div class="col-md-4 col-sm-6 mb-5 mb-md-0">
+                                        <div class="footer-widget footer-links">
+                                            
+                                            <h5 class="widget-title">Useful Links</h5>
+                                            <div class="footer-nav">
+                                                <ul>
+                                                    <li class="menu-item"><a href="#">ABOUT DUCATIBOX</a></li>
+                                                    <li class="menu-item"><a href="#">MEMBERSHIP DETAILS</a></li>
+                                                    <li class="menu-item"><a href="#">OPENNING HOURS</a></li>
+                                                    <li class="menu-item"><a href="#">EXPERT MECHANICS</a></li>
+                                                    <li class="menu-item"><a href="#">CONTACT US</a></li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                    </div>
+            
+                                    <div class="col-md-4 col-sm-6 mb-5 mb-md-0">
+                                        <div class="footer-widget footer-links">
+                                            
+                                            <h5 class="widget-title">Newsletter</h5>
+                                            <form class="newsletter-form" method="post">
+                                                <div class="form-group mr-bottom-25">
+                                                    <input type="email" name="email" class="form-control" placeholder="Enter your email" required>
+                                                </div>
+                                                <button type="submit" class="btn-three">
+                                                    <span class="btn-wrap">
+                                                        <span class="text-first">Subscribe</span>
+                                                        <span class="text-second">Subscribe</span>
+                                                    </span>
+                                                </button>
+                                            </form>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Footer Bottom Part -->
+            <div class="footer-bottom">
+                <div class="container">
+                    <div class="footer-bottom-inner">
+                        <div class="copyright">
+                            <p>&copy;Copyright 2024 <a href="https://themeforest.net/user/wpthemebooster">DUCATIBOX</a>. All rights reserved</p>
+                        </div>
+                        <div class="social-box">
+                            <ul>
+                                <li><a href="https://www.facebook.com/" class="bi bi-facebook"></a></li>
+                                <li><a href="https://www.instagram.com/" class="bi bi-instagram"></a></li>
+                                <li><a href="https://www.linkedin.com/" class="bi bi-linkedin"></a></li>
+                                <li><a href="https://www.behance.com/" class="bi bi-behance"></a></li>
+                            </ul>
+                        </div>
+                        <div class="footer-nav-bottom">
+                            <ul>
+                                <li><a href="#">Privacy Policy</a></li>
+                                <li><a href="#">Term of Use</a></li>
+                                <li><a href="#">Support</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </footer>
+
+        <div class="totop">
+            <a href="#"><i class="bi bi-chevron-up"></i></a>
+        </div>
+        
+
+        <!-- Core JS -->
+        <script src="/static/assets/js/jquery-3.6.0.min.js"></script>
+
+        <!-- Framework -->
+        <script src="/static/assets/js/bootstrap.min.js"></script>
+        
+        <!-- WOW Scroll Effect -->
+        <script src="/static/plugins/wow/wow.min.js"></script>
+
+        <!-- Swiper Slider -->
+        <script src="/static/plugins/swiper/swiper-bundle.min.js"></script>
+
+        <!-- Odometer Counter -->
+        <script src="/static/plugins/odometer/appear.js"></script>
+        <script src="/static/plugins/odometer/odometer.js"></script>
+
+        <!-- Fancybox -->
+        <script src="/static/plugins/fancybox/jquery.fancybox.min.js"></script>
+
+        <!-- Flatpickr -->
+        <script src="/static/plugins/flatpickr/flatpickr.min.js"></script>
+
+        <!-- Nice Select -->
+        <script src="/static/plugins/nice-select/jquery.nice-select.min.js"></script>
+
+        <!-- Theme Custom JS -->
+        <script src="/static/assets/js/theme.js"></script>
+        <script src="/static/assets/js/pricetable-toggler.js"></script>
+    </body>
+
+<!-- Mirrored from wpthemebooster.com/demo/themeforest/html/ducatibox/index.html by HTTrack Website Copier/3.x [XR&CO'2014], Thu, 12 Dec 2024 12:18:11 GMT -->
+</html>

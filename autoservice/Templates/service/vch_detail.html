@@ -1,0 +1,46 @@
+{% extends "service/ser_common.html" %}
+
+{% block content %}
+<div class="container mt-5">
+    <h2 class="mb-4 text-center"><i class="fas fa-car"></i> Vehicle Buy List</h2>
+
+    {% if list %}
+    <div class="row">
+        {% for vehicle in list %}
+        <div class="col-md-4 col-sm-6 mb-4">
+            {% if vehicle.agreed_price > 0 %}
+                <div class="card shadow-sm h-100">
+                    <!-- Vehicle Image -->
+                    {% if vehicle.image %}
+                    <img src="{{ vehicle.image.url }}" class="card-img-top" alt="{{ vehicle.vehiclename }}" style="height: 200px; object-fit: cover;">
+                    {% else %}
+                    <div class="text-center p-4 bg-light">No Image Available</div>
+                    {% endif %}
+
+                    <div class="card-body">
+                        <h5 class="card-title"><i class="fas fa-car-side"></i> {{ vehicle.vehiclename }}</h5>
+                        <p class="card-text"><strong><i class="fas fa-calendar"></i> Make Year:</strong> {{ vehicle.make_year }}</p>
+                        <p class="card-text"><strong><i class="fas fa-tag"></i> Price:</strong> ₹{{ vehicle.price }}</p>
+                        <p class="card-text"><strong><i class="fas fa-handshake"></i> Agreed Price:</strong> ₹{{ vehicle.agreed_price }}</p>
+                        
+                        <span class="badge 
+                            {% if vehicle.status == 'Pending' %} bg-warning 
+                            {% elif vehicle.status == 'Approved' %} bg-success 
+                            {% else %} bg-danger {% endif %}">
+                            {{ vehicle.status }}
+                        </span>
+
+                        <p class="mt-2 text-muted"><i class="fas fa-info-circle"></i> {{ vehicle.description|truncatewords:15 }}</p>
+                    </div>
+                </div>
+            {% endif %}
+        </div>
+        {% endfor %}
+    </div>
+    {% else %}
+    <div class="alert alert-info text-center" role="alert">
+        <i class="fas fa-exclamation-circle"></i> No vehicles available at the moment.
+    </div>
+    {% endif %}
+</div>
+{% endblock %}

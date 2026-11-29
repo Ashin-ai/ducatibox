@@ -1,0 +1,42 @@
+{% extends "service/ser_common.html" %}
+{% block content %}
+<br><br>
+<div class="container mt-5">
+    <h2 class="text-center mb-4">Order Details</h2>
+
+    {% if det %}
+    <div class="row">
+        {% for order in det %}
+        <div class="col-md-6 col-lg-4 mb-4">
+            <div class="card shadow">
+                <div class="card-body">
+                    <h5 class="card-title text-primary">Order ID: {{ order.id }}</h5>
+                    <p class="card-text"><strong>Name:</strong> {{ order.name }}</p>
+                    <p class="card-text"><strong>Phone:</strong> {{ order.phone }}</p>
+                    <p class="card-text"><strong>Address:</strong> {{ order.address }}, {{ order.city }}, {{ order.state }}, {{ order.postal_code }}, {{ order.country }}</p>
+                    
+                    <hr>
+
+                    <h6 class="text-secondary">Product Details</h6>
+                    <p class="card-text"><strong>Product:</strong> {{ order.product.name }}</p>
+                    <p class="card-text"><strong>Price:</strong> ₹{{ order.product.price|floatformat:2 }}</p>
+                    <p class="card-text"><strong>Status:</strong> 
+                        <span class="badge {% if order.status == 'Delivered' %}bg-success{% elif order.status == 'Pending' %}bg-warning{% else %}bg-danger{% endif %}">
+                            {{ order.status }}
+                        </span>
+                    </p>
+
+                    
+                </div>
+            </div>
+        </div>
+        {% endfor %}
+    </div>
+    {% else %}
+    <div class="alert alert-info text-center">
+        <i class="bi bi-cart-x"></i> No orders available.
+    </div>
+    {% endif %}
+</div>
+<br><br><br>
+{% endblock %}

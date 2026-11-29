@@ -1,0 +1,47 @@
+{% extends "user/user_common.html" %}
+
+{% block content %}
+<br><br><br>
+<style>
+    .search-box {
+        max-width: 400px;
+        margin: auto;
+    }
+</style>
+
+<div class="container mt-5">
+    <h2 class="text-center mb-4">Service Centers</h2>
+
+    <!-- Search Form -->
+    <!-- <form method="GET" action="/service_centerview/" class="search-box mb-4">
+        <input type="text" name="q" class="form-control" placeholder="Search by Name or Location" value="{{ query }}">
+        <button type="submit" class="btn btn-primary mt-2">Search</button>
+    </form> -->
+<br><br>
+    <div class="row">
+        {% for center in service %}
+        <div class="col-md-4">
+            <div class="card mb-4">
+                <!-- {% if center.image %}
+                <img src="{{ center.image.url }}" class="card-img-top" alt="{{ center.center_name }}" style="height: 250px;">
+                {% else %}
+                <img src="/static/default-service-image.jpg" class="card-img-top" alt="Default Image">
+                {% endif %} -->
+                <div class="card-body">
+                    <h5 class="card-title">{{ center.center_name }}</h5>
+                    <p class="card-text"><strong>Service Type:</strong> {{ center.service_type }}</p>
+                    <p class="card-text"><strong>Address:</strong> {{ center.address }}</p>
+                    <p class="card-text"><strong>Phone:</strong> {{ center.phone_number }}</p>
+                    <p class="card-text"><strong>Email:</strong> {{ center.email }}</p>
+                    <br><br>
+                    <a href="/servicerequest/?id={{ center.id }}" class="btn btn-success">Service Booking</a>
+                </div>
+            </div>
+        </div>
+        {% empty %}
+        <p class="text-center">No service centers found for "{{ query }}".</p>
+        {% endfor %}
+    </div>
+</div>
+<br><br>
+{% endblock %}

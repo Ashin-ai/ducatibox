@@ -1,0 +1,75 @@
+{% extends "service/ser_common.html" %}
+
+{% block content %}
+<style>
+   button a.one {
+    background-color: green;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 4px;
+    text-decoration: none;
+}
+
+button a.two {
+    background-color: red;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 4px;
+    text-decoration: none;
+}
+
+button a:hover {
+    opacity: 0.8;
+    background-color: rgb(24, 14, 1);
+}
+
+</style>
+<br>
+<br>
+<br>
+<div class="container mt-5">
+    <h2 class="mb-4">Customer List</h2>
+    <table class="table table-striped table-bordered">
+        <thead class="table-dark">
+            <tr>
+                <th>No</th>
+                <th>Name</th>
+                <th>Email</th>
+                <th>Phone</th>
+                <th>Address</th>
+                <th>Status</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for customer in cus %}
+                <tr>
+                    <td>{{ forloop.counter }}</td>
+                    <td>{{ customer.name }}</td>
+                    <td>{{ customer.email }}</td>
+                    <td>{{ customer.phone_number }}</td>
+                    <td>{{ customer.address }}</td>
+                    <td>{{ customer.status }}</td>
+                    <td>
+                        {% if customer.status == 'pending' %}
+                            <button><a href="/accept/?id={{ customer.id }}" class="one">Approve</a></button>
+                        {% elif customer.status == 'approved' %}
+                            <button><a href="/reject/?id={{ customer.id }}" class="two">Reject</a></button>
+                        {% else %}
+                            <span class="status unknown">No Action Required</span>
+                        {% endif %}
+                    </td>
+                    
+                </tr>
+            {% empty %}
+                <tr>
+                    <td colspan="5" class="text-center">No customers found.</td>
+                </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+</div>
+<br>
+<br>
+<br>
+{% endblock %}

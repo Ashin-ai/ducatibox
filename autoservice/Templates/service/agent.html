@@ -1,0 +1,51 @@
+{% extends "service/ser_common.html" %}
+
+{% block content %}
+<style>
+    .one,.two{
+        background-color: red;
+        color: white;
+        padding: 8px;
+    }
+</style>
+
+<br>
+<br>
+<div class="container mt-5">
+    <h2 class="mb-4" style="text-align: center;">Service Requests</h2>
+    <table class="table table-striped table-bordered">
+        <thead class="table-dark">
+                <tr>
+                    <th>FirstName</th>
+                    <th>Lastname</th>
+                    <th>phone_number</th>
+                    <th>Email</th>
+                    <th>Address</th>
+                    <th>Service Status</th>
+                    <th>Actions</th>
+                </tr>
+                {% for request in agtm %}
+                <tr>
+                    <td>{{ request.firstname }}</td>
+                    <td>{{ request.lastname }}</td>
+                    <td>{{ request.phone_number }}</td>
+                    <td>{{ request.email }}</td>
+                    <td>{{ request.address }}</td>
+                    <td>{{ request.status }}</td>
+                    <td>
+                        {% if request.status == 'pending' %}
+                            <button><a href="/acceptagent/?id={{ request.id }}" class="one">Approved</a></button>
+                            <button><a href="/rejectagent/?id={{ request.id }}" class="two">Rejected</a></button>
+                        
+                        {% endif %}
+                    </td>
+                    
+                </tr>
+                {% endfor %}
+            
+    </table>
+</div>
+<br>
+<br>
+<br>
+{% endblock %}

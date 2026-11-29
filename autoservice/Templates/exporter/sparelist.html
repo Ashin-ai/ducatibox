@@ -1,0 +1,121 @@
+{% extends "exporter/common.html" %}
+{% block content %}
+
+<body>
+    <!-- Mobile Responsive Menu -->
+    <div class="mr_menu">
+        <button type="button" class="mr_menu_close"><i class="bi bi-x-lg"></i></button>
+        <div class="logo"></div> <!-- Keep this div empty. Logo will come here by JavaScript -->
+        <div class="mr_navmenu"></div> <!-- Keep this div empty. Menu will come here by JavaScript -->
+    </div>
+
+    <!-- Sidebar Information -->
+    <div class="aside_info_wrapper">
+        <button class="aside_close"><i class="bi bi-x-lg"></i></button>
+        <div class="aside_logo">
+            <a href=""><img src="/static/assets/img/logo.svg" alt="Logo"></a>
+        </div>
+        <div class="aside_info_inner">
+            <p>When you bring your vehicle to Ducatibox Car Mechanic Center, you can rest easy knowing that your vehicle is in professional hands.</p>
+            <div class="aside_info_inner_box">
+                <div class="wptb-office">
+                    <div class="wptb-item--inner">
+                        <div class="wptb-item--subtitle">Call Us Anytime</div>
+                        <h5 class="wptb-item--title"><a href="tel:+12345677345">+123 45677345</a></h5>
+                    </div>
+                </div>
+                <div class="wptb-office">
+                    <div class="wptb-item--inner">
+                        <div class="wptb-item--subtitle">Send Us Mail</div>
+                        <h5 class="wptb-item--title"><a href="mailto:ducatiboxcar@email.com">ducatiboxcar@email.com</a></h5>
+                    </div>
+                </div>
+                <div class="wptb-office">
+                    <div class="wptb-item--inner">
+                        <div class="wptb-item--subtitle">Visit Our Workshop</div>
+                        <h5 class="wptb-item--title">
+                            <a href="#">17110 116th Ave SE Unit A, Renton, WA 98058-5055</a>
+                        </h5>
+                    </div>
+                </div>
+            </div>
+            <div class="social_sites">
+                <ul class="d-flex align-items-center">
+                    <li><a href="https://facebook.com/yourpage"><i class="bi bi-facebook"></i></a></li>
+                    <li><a href="https://twitter.com/yourpage"><i class="bi bi-twitter"></i></a></li>
+                    <li><a href="https://instagram.com/yourpage"><i class="bi bi-instagram"></i></a></li>
+                    <li><a href="https://linkedin.com/yourpage"><i class="bi bi-linkedin"></i></a></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Wrapper -->
+    <main class="wrapper">
+        <div class="wptb-page-heading" style="background-image: url('/static/assets/img/background/page-header-bg.jpg');">
+            <div class="container">
+                <div class="wptb-item--inner">
+                    <h2 class="wptb-item--title">Spare Shop</h2>
+                    <div class="wptb-breadcrumb-wrap">
+                        <ul class="wptb-breadcrumb">
+                            <li><a href="/exporterhome/">Home</a></li>
+                            <li><span>Spare Shop</span></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <section class="wptb-shop pd-bottom-300">
+            <div class="container">
+                <div class="row">
+                    <!-- Product Grid -->
+                    <div class="col-lg-9 col-md-8 pe-md-5">
+                        <div class="shop_filtering_method d-flex align-items-center flex-wrap">
+                            <div class="view_type_wrapper d-flex align-items-center">
+                                <ul class="nav view_type d-flex align-items-center">
+                                    <li>
+                                        <a class="icon-grid active" id="grid-tab" data-bs-toggle="tab" href="#grid">
+                                            <i class="bi bi-grid-3x3-gap-fill"></i>
+                                        </a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="tab-content">
+                            <div class="tab-pane fade active show" id="grid" role="tabpanel" aria-labelledby="grid-tab">
+                                <div class="product_view_grid product_col_3">
+                                    {% for i in spr %}
+                                    <div class="product_item">
+                                        <div class="product_thumb">
+                                            <span class="badge-sale">Sale</span>
+                                            <div class="product_imagebox">
+                                                <img class="primary_img" src="{{ i.image.url }}" alt="">
+                                                <h3 class="product_price" style="text-align: center;">${{ i.price }}</h3>
+                                                <h3 class="product_price" style="text-align: center;">{{ i.name }}</h3>
+                                                <!-- <div class="cart_button">
+                                                    <a href="" class="btn">Add to Cart</a>
+                                                </div> -->
+                                            </div>
+                                        </div>
+                                    </div>
+                                    {% empty %}
+                                    <p>No products available at the moment.</p>
+                                    {% endfor %}
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Sidebar for Filters -->
+                    <div class="col-lg-3 col-md-4">
+                        <!-- Add filter options or additional widgets here -->
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+</body>
+
+{% endblock %}

@@ -1,0 +1,100 @@
+{% extends "service/ser_common.html" %}
+{% block content %}
+
+<!-- Main Wrapper -->
+<main class="wrapper">
+    <div class="wptb-page-heading" style="background-image: url('/static/assets/img/background/page-header-bg.jpg');">
+        <div class="container">
+            <div class="wptb-item--inner">
+                <h2 class="wptb-item--title">Shop</h2>
+                <div class="wptb-breadcrumb-wrap">
+                    <ul class="wptb-breadcrumb">
+                        <li><a href="#">Home</a></li>
+                        <li><span>Shop</span></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <section class="wptb-shop pd-bottom-300">
+        <div class="container">
+            <div class="col-lg-10 col-md-10 pe-md-6">
+                <div class="tab-content">
+                    <div class="tab-pane fade active show" id="grid" role="tabpanel">
+                        <div class="product_view_grid product_col_4">
+                            {% for vehicle in li %}
+                            <div class="product_item">
+                                {% if not vehicle.agreed_price %}
+                                    <div class="product_thumb">
+                                        <span class="badge-sale">Sale</span>
+                                        <div class="product_imagebox">
+                                            {% if vehicle.image %}
+                                            <img src="{{ vehicle.image.url }}" alt="{{ vehicle.vehiclename }}" style="width: auto; height: 300px;">
+                                            {% endif %}
+                                            <div class="product_details" style="color: black;">
+                                                <h3>{{ vehicle.vehiclename }}</h3>
+                                                <p>Year: {{ vehicle.make_year }}</p>
+                                                <p>Price: ${{ vehicle.price }}</p>
+                                                <p>Description: {{ vehicle.description }}</p>
+                                            </div>
+                                            <div class="cart_button">
+                                                <button type="button" class="btn" data-bs-toggle="modal" data-bs-target="#buyModal_{{ vehicle.id }}" data-id="{{ vehicle.id }}">
+                                                    Buy
+                                                </button>
+                                            </div>
+
+                                            <!-- ✅ Modal for Entering Service Amount (Unique ID for each vehicle) -->
+                                            <div class="modal fade" id="buyModal_{{ vehicle.id }}" tabindex="-1" aria-labelledby="buyModalLabel_{{ vehicle.id }}" aria-hidden="true">
+                                                <div class="modal-dialog">
+                                                    <div class="modal-content">
+                                                        <div class="modal-header">
+                                                            <h5 class="modal-title" id="buyModalLabel_{{ vehicle.id }}">Enter your Amount</h5>
+                                                            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                                                        </div>
+                                                        <div class="modal-body">
+                                                            <form method="POST">
+                                                                {% csrf_token %}
+                                                                <input type="hidden" name="vechile_id" value="{{ vehicle.id }}">
+                                                                <input type="number" step="0.01" name="agreed_price" placeholder="Enter Agreed Price" required>
+                                                                <br>
+                                                                <button type="submit">Save</button>
+                                                            </form>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <!-- ✅ End Modal -->
+
+                                        </div>
+                                    </div>
+                                {% endif %}    
+                            </div>
+                            {% endfor %}
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+
+<!-- ✅ JavaScript: Fixing vehicle ID assignment in the modal -->
+<script>
+    document.addEventListener('DOMContentLoaded', function () {
+        const buyButtons = document.querySelectorAll('.cart_button .btn');
+
+        buyButtons.forEach(button => {
+            button.addEventListener('click', function () {
+                const vehicleId = this.getAttribute('data-id');
+                const modal = document.querySelector(`#buyModal_${vehicleId}`);
+                if (modal) {
+                    const inputField = modal.querySelector('input[name="vechile_id"]');
+                    inputField.value = vehicleId;
+                }
+            });
+        });
+    });
+</script>
+
+{% endblock %}
